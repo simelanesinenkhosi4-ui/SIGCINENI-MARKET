@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Discover local shops and products around Sigcineni, Eswatini.">
+<title>Sigcineni Market | Discover Local Shops</title>
+<style>
+:root{--green:#176b45;--green2:#0e5133;--cream:#f7f8f3;--ink:#17231c;--muted:#66736b;--line:#e3e9e2;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:850;font-size:1.12rem}
+.logo{width:42px;height:42px;border-radius:13px;background:var(--green);color:white;display:grid;place-items:center;font-size:1.3rem}
+.navright{display:flex;align-items:center;gap:12px}.lang,.btn{border:1px solid var(--line);background:white;border-radius:10px;padding:10px 13px;font:inherit;font-weight:650;cursor:pointer}
+.btn.primary{background:var(--green);border-color:var(--green);color:white;text-decoration:none;display:inline-block}.btn.primary:hover{background:var(--green2)}
+.hero{padding:58px 0 42px;background:linear-gradient(120deg,#e7f2e9,#f7f8f3 65%)}
+.kicker{color:var(--green);font-weight:750;letter-spacing:.06em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.06;letter-spacing:-.04em;max-width:760px;margin:12px 0}
+.hero p{max-width:650px;color:var(--muted);font-size:1.08rem}
+.searchrow{display:flex;gap:10px;max-width:720px;margin-top:24px}
+input,select{font:inherit;border:1px solid var(--line);border-radius:10px;padding:13px 14px;background:white;min-width:0}
+.searchrow input{flex:1}
+section{padding:36px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}
+h2{font-size:1.65rem;letter-spacing:-.025em;margin:0 0 5px}.sub{color:var(--muted);margin:0}
+.categories{display:flex;flex-wrap:wrap;gap:9px}.chip{border:1px solid var(--line);background:white;border-radius:999px;padding:9px 14px;cursor:pointer;font:inherit}.chip.active{background:#e3f0e6;border-color:#b9d4c0;color:var(--green2);font-weight:750}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;min-height:215px;box-shadow:0 3px 12px #193b2010}
+.cardtop{display:flex;justify-content:space-between;gap:10px;align-items:start}.emoji{font-size:1.8rem;background:#f0f5ef;border-radius:12px;width:52px;height:52px;display:grid;place-items:center}
+.tag{font-size:.75rem;color:var(--green2);background:#eaf4ec;border-radius:999px;padding:5px 9px;white-space:nowrap}
+.card h3{margin:14px 0 3px;font-size:1.12rem}.meta{color:var(--muted);font-size:.9rem}.desc{color:#46534a;font-size:.93rem;margin:10px 0 16px}
+.card .btn{margin-top:auto;text-align:center}.empty{padding:30px;text-align:center;background:white;border:1px dashed var(--line);border-radius:14px;color:var(--muted);grid-column:1/-1}
+.callout{background:#eaf2e9;border:1px solid #d6e5d7;border-radius:18px;padding:25px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.callout p{color:var(--muted);margin:5px 0 0}.callout h2{font-size:1.4rem}
+footer{background:#14251b;color:#eaf2ec;padding:30px 0;margin-top:30px}footer p{color:#c2d0c5;font-size:.9rem;margin:6px 0}
+.note{font-size:.82rem;color:var(--muted);margin-top:14px}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wrap{padding:0 15px}.nav{min-height:65px}.brand{font-size:1rem}.navright{gap:6px}.lang{padding:8px}.hero{padding:42px 0 32px}.searchrow{flex-direction:column}.grid{grid-template-columns:1fr}.sectionhead{align-items:start;flex-direction:column}.callout{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="logo">S</span><span>Sigcineni Market</span></a>
+<div class="navright"><button class="lang" id="language" type="button">siSwati</button><a class="btn primary" href="#shops" data-en="Explore shops" data-ss="Buka titolo">Explore shops</a></div>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="kicker" data-en="Your local shopping guide" data-ss="Umhlahlandlela wetitolo tasendzaweni">Your local shopping guide</div>
+<h1 data-en="Discover shops around Sigcineni." data-ss="Tfola titolo letisedvute neSigcineni.">Discover shops around Sigcineni.</h1>
+<p data-en="Find local businesses, explore what they offer, then contact the shop directly on WhatsApp. Supporting local starts here." data-ss="Tfola emabhizinisi asendzaweni, ubone loko lakutsengisako, bese uchumana nesitolo ngeWhatsApp. Sisekela emabhizinisi etfu.">Find local businesses, explore what they offer, then contact the shop directly on WhatsApp. Supporting local starts here.</p>
+<div class="searchrow"><input id="search" type="search" placeholder="Search shops or products..." aria-label="Search shops or products"><button class="btn primary" id="searchBtn" data-en="Search" data-ss="Sesha">Search</button></div>
+</div></div>
+<section class="wrap">
+<div class="sectionhead"><div><h2 data-en="Browse by category" data-ss="Buka ngetigaba">Browse by category</h2><p class="sub" data-en="Choose what you are looking for." data-ss="Khetsa loko lokufunako.">Choose what you are looking for.</p></div></div>
+<div class="categories" id="categories">
+<button class="chip active" data-cat="All" data-en="All" data-ss="Konkhe">All</button>
+<button class="chip" data-cat="Groceries" data-en="Groceries" data-ss="Kudla nekudla kwemakhaya">Groceries</button>
+<button class="chip" data-cat="Fashion" data-en="Fashion" data-ss="Timphahla">Fashion</button>
+<button class="chip" data-cat="Electronics" data-en="Electronics" data-ss="Tebuchwepheshe">Electronics</button>
+<button class="chip" data-cat="Hardware" data-en="Hardware" data-ss="Tintfo tek construir">Hardware</button>
+<button class="chip" data-cat="Food" data-en="Food & takeaways" data-ss="Kudla lokuphekiwe">Food & takeaways</button>
+<button class="chip" data-cat="Agriculture" data-en="Agriculture" data-ss="Kulima">Agriculture</button>
+</div>
+</section>
+<section class="wrap" id="shops">
+<div class="sectionhead"><div><h2 data-en="Local shops" data-ss="Titolo tasendzaweni">Local shops</h2><p class="sub" data-en="Contact each business directly for prices, stock and opening times." data-ss="Chumana nesitolo ngalokucondzile ngemaphayisi, tintfo letikhona netikhatsi tekusebenta.">Contact each business directly for prices, stock and opening times.</p></div></div>
+<div class="grid" id="shopGrid">
+<div class="empty" data-en="Shop listings will appear here once local businesses join. Check back soon!" data-ss="Titolo titawubonakala lapha nasekujoyineni emabhizinisi endzaweni. Buyela masinyane!">Shop listings will appear here once local businesses join. Check back soon!</div>
+</div>
+<p class="note" data-en="Listings are added only with the shop owner's permission. Product availability and prices should be confirmed directly with each shop." data-ss="Titolo tifakwa ngemvume yemnikati. Sicela ucinisekise emaphayisi nekutsi tintfo tikhona ngco esitolo.">Listings are added only with the shop owner's permission. Product availability and prices should be confirmed directly with each shop.</p>
+</section>
+<section class="wrap"><div class="callout"><div><h2 data-en="Own a local business?" data-ss="Unelibusiness lasendzaweni?">Own a local business?</h2><p data-en="Get your shop in front of more people around Sigcineni." data-ss="Yenta kutsi bantfu labanyenti eSigcineni bati ngesitolo sakho.">Get your shop in front of more people around Sigcineni.</p></div><a class="btn primary" href="mailto:YOUR_EMAIL@example.com?subject=Sigcineni%20Market%20listing" data-en="Ask to be listed" data-ss="Cela kufakwa">Ask to be listed</a></div>
+<p class="note" data-en="Website owner: replace the example email address with your business email before publishing." data-ss="Umnikati wewebsite: faka i-email yakho yebhizinisi esikhundleni sale lesibonelo ngaphambi kwekushicilela.">Website owner: replace the example email address with your business email before publishing.</p></section>
+</main>
+<footer><div class="wrap"><strong>Sigcineni Market</strong><p data-en="A local directory helping customers discover nearby businesses." data-ss="Indzawo yekutfola emabhizinisi asedvute nawe.">A local directory helping customers discover nearby businesses.</p><p>© <span id="year"></span> Sigcineni Market</p><p data-en="Independent advertising directory. Shops are responsible for their own products, prices and sales." data-ss="Luhlu lolutimele lwekukhangisa. Titolo tinemtfwalo wetintfo tato, emaphayisi nekutsengisa.">Independent advertising directory. Shops are responsible for their own products, prices and sales.</p></div></footer>
+<script>
+const translations = {en:"en",ss:"ss"};
+let currentLang="en", activeCategory="All";
+document.getElementById("year").textContent=new Date().getFullYear();
+function setLanguage(lang){
+ currentLang=lang;
+ document.documentElement.lang=lang==="en"?"en":"ss";
+ document.querySelectorAll("[data-en]").forEach(el=>{el.textContent=el.dataset[lang]||el.dataset.en;});
+ document.getElementById("language").textContent=lang==="en"?"siSwati":"English";
+ document.getElementById("search").placeholder=lang==="en"?"Search shops or products...":"Sesha titolo nobe tintfo...";
+}
+document.getElementById("language").addEventListener("click",()=>setLanguage(currentLang==="en"?"ss":"en"));
+document.querySelectorAll(".chip").forEach(btn=>btn.addEventListener("click",()=>{
+ document.querySelectorAll(".chip").forEach(x=>x.classList.remove("active"));
+ btn.classList.add("active");activeCategory=btn.dataset.cat;filterShops();
+}));
+function filterShops(){
+ const q=document.getElementById("search").value.trim().toLowerCase();
+ document.querySelectorAll(".shop-card").forEach(card=>{
+  const matchCat=activeCategory==="All"||card.dataset.category===activeCategory;
+  const matchText=(card.dataset.search||"").toLowerCase().includes(q);
+  card.hidden=!(matchCat&&matchText);
+ });
+}
+document.getElementById("searchBtn").addEventListener("click",filterShops);
+document.getElementById("search").addEventListener("input",filterShops);
+</script>
+</body>
+</html>
